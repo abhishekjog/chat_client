@@ -1,0 +1,9 @@
+{
+  "host": "your-netezza-host.example.com",
+  "port": "5480",
+  "username": "your_username",
+  "password": "your_password",
+  "database": "your_database",
+  "schema": "your_schema",
+  "tablename": "your_table"
+}
